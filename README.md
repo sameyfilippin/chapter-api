@@ -37,6 +37,7 @@ Controllers, Services, Repositories, Models, DTOs e Data.
 3. Ajustar a conexao em appsettings.json, se necessario.
 4. Executar os comandos abaixo no PowerShell:
 
+    ```powershell
     dotnet restore
     dotnet user-secrets init
     $bytes = New-Object byte[] 32
@@ -45,6 +46,7 @@ Controllers, Services, Repositories, Models, DTOs e Data.
     $rng.Dispose()
     dotnet user-secrets set "Jwt:Key" ([Convert]::ToBase64String($bytes))
     dotnet run -- --Chapter:ProtegerSenhaTeste=true
+    ```
 
 5. Informar a senha ficticia 1234 quando solicitada.
 6. Executar dotnet run.
@@ -68,3 +70,4 @@ Credenciais exclusivamente para testes locais.
 
 Projeto destinado ao aprendizado e demonstracao local,
 sem configuracao de seguranca para producao.
+
